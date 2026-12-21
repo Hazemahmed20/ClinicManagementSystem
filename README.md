@@ -86,7 +86,7 @@ The system leverages ASP.NET Core Identity to enforce strict authorization polic
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/HazemAshrafEmamm/ClinicManagementSystem.git
+   git clone https://github.com/Hazemahmed20/ClinicManagementSystem.git
    cd ClinicManagementSystem
    ```
 
@@ -96,7 +96,7 @@ The system leverages ASP.NET Core Identity to enforce strict authorization polic
    ```
 
 3. **Database Migration & Initialization:**
-   The application uses SQLite and is configured to seed the initial Admin account and Roles automatically. To apply migrations and create `app.db`:
+   The application uses SQLite and seeds the initial roles, staff accounts and specialties automatically on startup (`Program.cs` calls `Database.Migrate()` then `DbSeeder.SeedAsync`). Running the app is enough to create `app.db`; the command below is only needed if you want the database created before the first run:
    ```bash
    dotnet ef database update
    ```
@@ -139,9 +139,19 @@ If you'd like to contribute, please fork the repository and use a feature branch
 
 ---
 
+## 📚 Docs
+
+- `docs/ITI_MVC_ClinicManagementSystem_Project.mp4` - full recorded walkthrough of the four portals (13 min).
+- `docs/screenshots/` - the doctor dashboard and the patient booking form.
+
+![Doctor portal](docs/screenshots/doctor-portal.png)
+![Patient booking](docs/screenshots/patient-booking.png)
+
+---
+
 ## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+No license file is included in this repository.
 
 ---
 <p align="center">
